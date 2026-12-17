@@ -1,0 +1,81 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      '@tencent-qqmail/agently-cli':
+        specifier: 1.0.19
+        version: 1.0.19
+
+packages:
+
+  '@tencent-qqmail/agently-cli-darwin-arm64@1.0.19':
+    resolution: {integrity: sha512-LDattNmiIrBg1tBDegXxCBXp7aLwsZUdFS3w7CM/tisoqOFgwzUSVKomrznq+n7Xb1s9p8fYvBG+e/gOtI+caA==}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@tencent-qqmail/agently-cli-darwin-x64@1.0.19':
+    resolution: {integrity: sha512-H1moZc7RZI3w64zn9zkZ//k+l9idwy8W1XvLjXhVtug828NjtWKZD4XSdnvsEkTRyQIwHGxMPtpICcEJTjeueA==}
+    cpu: [x64]
+    os: [darwin]
+
+  '@tencent-qqmail/agently-cli-linux-arm64@1.0.19':
+    resolution: {integrity: sha512-+CaOoO+dbo/KjkGNVLV6RpuX1HaQ633Bz4xQQ5Vahn2l5a7aeiKWfqUKSvOS7OntrQsppyJ7McD/OjijudLdvQ==}
+    cpu: [arm64]
+    os: [linux]
+
+  '@tencent-qqmail/agently-cli-linux-x64@1.0.19':
+    resolution: {integrity: sha512-L1vJUJGPtu+/V+EVGa73kJFUt+CTuobGBrGKkoARJTheUwTUmjJcM5dV6jhu+BI5BKQdRvCVvSI5U9uoyNDX1Q==}
+    cpu: [x64]
+    os: [linux]
+
+  '@tencent-qqmail/agently-cli-win32-arm64@1.0.19':
+    resolution: {integrity: sha512-h1jK2rJSGMFJYVMqNNJpF8DIEZiI6l3tqdfd0qvpRzFZhEPVSsl9sLgMKBlrlf2kuPQrtielBGZ228ZUf1K/mg==}
+    cpu: [arm64]
+    os: [win32]
+
+  '@tencent-qqmail/agently-cli-win32-x64@1.0.19':
+    resolution: {integrity: sha512-qwIKfkOlbomWsw/5nA2m5LN8XYskFzSowRM9U4A4i2Z+JmqQE/yNZQNYqyCe/3bBILGY4z6iMnYAMnZG9mYQMg==}
+    cpu: [x64]
+    os: [win32]
+
+  '@tencent-qqmail/agently-cli@1.0.19':
+    resolution: {integrity: sha512-mXb2F7/gXZtOc/fT1J1ZM3f9gyhgI24I3iGD7i1F8vjDR1ED1Fmf7/q+Q0QKGbfbj/90Idu2amTg+/TjJd4sNQ==}
+    engines: {node: '>=16'}
+    cpu: [x64, arm64]
+    os: [darwin, linux, win32]
+    hasBin: true
+
+snapshots:
+
+  '@tencent-qqmail/agently-cli-darwin-arm64@1.0.19':
+    optional: true
+
+  '@tencent-qqmail/agently-cli-darwin-x64@1.0.19':
+    optional: true
+
+  '@tencent-qqmail/agently-cli-linux-arm64@1.0.19':
+    optional: true
+
+  '@tencent-qqmail/agently-cli-linux-x64@1.0.19':
+    optional: true
+
+  '@tencent-qqmail/agently-cli-win32-arm64@1.0.19':
+    optional: true
+
+  '@tencent-qqmail/agently-cli-win32-x64@1.0.19':
+    optional: true
+
+  '@tencent-qqmail/agently-cli@1.0.19':
+    optionalDependencies:
+      '@tencent-qqmail/agently-cli-darwin-arm64': 1.0.19
+      '@tencent-qqmail/agently-cli-darwin-x64': 1.0.19
+      '@tencent-qqmail/agently-cli-linux-arm64': 1.0.19
+      '@tencent-qqmail/agently-cli-linux-x64': 1.0.19
+      '@tencent-qqmail/agently-cli-win32-arm64': 1.0.19
+      '@tencent-qqmail/agently-cli-win32-x64': 1.0.19
